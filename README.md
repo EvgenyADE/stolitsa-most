@@ -19,7 +19,7 @@
 **Claude Code / Cowork, через маркетплейс:**
 
 ```
-/plugin marketplace add <ваш-аккаунт>/stolitsa-most
+/plugin marketplace add EvgenyADE/stolitsa-most
 /plugin install stolitsa-most@stolitsa-most-marketplace
 ```
 
