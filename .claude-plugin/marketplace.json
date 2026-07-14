@@ -1,0 +1,13 @@
+{
+  "name": "stolitsa-most-marketplace",
+  "owner": {
+    "name": "Evgeny Rudakov"
+  },
+  "plugins": [
+    {
+      "name": "stolitsa-most",
+      "source": "./plugins/stolitsa-most",
+      "description": "Статьи в стиле журнала «Столица» эпохи Мостовщикова (1997): личный сказ, ирония с нежностью, канцелярит как игра, короткая ударная фраза."
+    }
+  ]
+}
